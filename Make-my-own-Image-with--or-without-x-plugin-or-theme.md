@@ -19,5 +19,7 @@ fi
 ```````
 
 For convenience you can use the ${COMMAND} variables instead of wp-cli command directly. That will save you time to create the command, as you can see ${COMMAND} has the 'wp --allow-root --path=/var/www/html' value.
+
+After modifying the install-plugins.sh you can rebuild the docker image.
  
 For more info about wp-cli you find out at: http://wp-cli.org/commands/
